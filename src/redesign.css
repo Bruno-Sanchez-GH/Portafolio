@@ -75,3 +75,16 @@ html,body,#root{height:auto;min-height:100%}body{overflow-x:hidden;overflow-y:au
 .portfolio-page .project-modal{max-width:720px}
 .portfolio-page .project-modal-content h2{font-size:clamp(2.5rem,6vw,4rem)}
 @media(max-width:650px){.case-study-visual{height:205px}}
+
+/* Scrolling must remain available: the original carousel stylesheet locked the viewport. */
+html{height:auto!important;overflow-y:auto!important;scroll-behavior:smooth}
+body{height:auto!important;min-height:100vh!important;overflow-x:hidden!important;overflow-y:auto!important}
+#root{height:auto!important;min-height:100vh!important;overflow:visible!important}
+.page.portfolio-page{height:auto!important;min-height:100vh!important;overflow:visible!important;display:block!important}
+.portfolio-page .background-squares{height:100%;max-height:none;overflow:hidden;z-index:0}
+.portfolio-page .background-square-group{position:fixed;pointer-events:none}
+.portfolio-page .squares-top-left{top:110px;left:-46px}
+.portfolio-page .squares-bottom-right{bottom:15px;right:-50px}
+.portfolio-page .portfolio-main,.portfolio-page .site-header{position:relative;z-index:1}
+.portfolio-page .portfolio-section{scroll-margin-top:24px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
