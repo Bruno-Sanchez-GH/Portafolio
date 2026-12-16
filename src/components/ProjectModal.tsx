@@ -91,16 +91,17 @@ export function ProjectModal({ project, trigger, onClose }: ProjectModalProps) {
 
         {project.details ? (
           <div className="project-modal-content">
+            <div className={`case-study-visual media-${project.imageTheme}`}><img src={project.image} alt={project.imageAlt} /></div>
             <p className="detail-category">{project.category}</p>
             <h2 id={titleId}>{project.title}</h2>
 
             <section className="project-modal-section" aria-labelledby={`${titleId}-summary`}>
-              <h3 id={`${titleId}-summary`}>En qué consiste</h3>
+              <h3 id={`${titleId}-summary`}>El problema y la solución</h3>
               <p id={descriptionId}>{project.details.summary}</p>
             </section>
 
             <section className="project-modal-section" aria-labelledby={`${titleId}-features`}>
-              <h3 id={`${titleId}-features`}>Qué permite hacer</h3>
+              <h3 id={`${titleId}-features`}>Decisiones y funcionalidades</h3>
               <ul>
                 {project.details.features.slice(0, 3).map((feature) => <li key={feature}>{feature}</li>)}
               </ul>
