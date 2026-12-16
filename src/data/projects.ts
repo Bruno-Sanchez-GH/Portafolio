@@ -100,9 +100,9 @@ export const projects: readonly Project[] = [
     details: {
       summary: 'API para centralizar logs y errores de distintos proyectos, pensada para facilitar su seguimiento. Permite organizar los registros y agrupar errores relacionados en incidentes.',
       features: [
-        'Recibir logs mediante API keys revocables y autenticación JWT.'
-        'Aislar datos por propietario, agrupar errores y consultar con filtros y paginación.'
-        'Explorar endpoints con Swagger y verificar comportamientos mediante pruebas automatizadas.'
+        'Recibir logs mediante API keys revocables y autenticación JWT.',
+        'Aislar datos por propietario, agrupar errores y consultar con filtros y paginación.',
+        'Explorar endpoints con Swagger y verificar comportamientos mediante pruebas automatizadas.',
       ],
     },
   },
