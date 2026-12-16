@@ -195,3 +195,25 @@ body{height:auto!important;min-height:100vh!important;overflow-x:hidden!importan
 @media(max-width:900px){.portfolio-hero{grid-template-columns:1fr;min-height:auto;padding:70px 0}.hero-composition{height:270px;max-width:600px;margin:15px auto 0}.portfolio-hero h1{font-size:clamp(4rem,9vw,6.5rem)}}
 @media(max-width:650px){.portfolio-hero h1{font-size:clamp(3.45rem,12vw,5.2rem)}.hero-composition{height:205px;max-width:380px}.portfolio-hero{gap:0;padding:58px 0 65px}.portfolio-hero .hero-description{font-size:.97rem}}
 @media(prefers-reduced-motion:reduce){.hero-square{animation:none;opacity:.75}}
+
+/* Mis Horitas: image first, balanced height, complete screenshot. */
+.feature-mis-horitas{display:flex;flex-direction:column;justify-content:flex-start}
+.feature-mis-horitas .feature-visual{order:0;flex:0 0 auto;min-height:0!important;height:clamp(310px,34vw,445px)!important;padding:22px 18px 0;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:#f9f3f6}
+.feature-mis-horitas .feature-visual img{display:block;width:auto;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 9px 13px #0002)}
+.feature-mis-horitas .feature-content{order:1;flex:1 1 auto;display:flex;flex-direction:column;min-height:0;padding:29px 30px 32px}
+.feature-mis-horitas .feature-actions{margin-top:auto;padding-top:25px}
+@media(max-width:900px){.feature-mis-horitas .feature-visual{height:365px!important}}
+@media(max-width:650px){.feature-mis-horitas .feature-visual{height:350px!important;padding:16px 12px 0}.feature-mis-horitas .feature-content{padding:25px 26px 29px}}
+/* Continuous independent paths: squares cross, overlap and separate without blocking content. */
+.hero-composition .hero-square{will-change:transform,opacity;animation-duration:17s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-direction:normal}
+.hero-composition .hero-square-a{animation-name:square-drift-a;animation-duration:19s}
+.hero-composition .hero-square-b{animation-name:square-drift-b;animation-duration:23s}
+.hero-composition .hero-square-c{animation-name:square-drift-c;animation-duration:21s}
+.hero-composition .hero-square-d{animation-name:square-drift-d;animation-duration:17s}
+.hero-composition .hero-square-e{animation-name:square-drift-e;animation-duration:25s}
+@keyframes square-drift-a{0%,100%{transform:translate(0,0) rotate(0deg);opacity:.65}25%{transform:translate(-21%,12%) rotate(8deg);opacity:.95}55%{transform:translate(15%,-14%) rotate(-7deg);opacity:.5}78%{transform:translate(-10%,8%) rotate(3deg);opacity:.85}}
+@keyframes square-drift-b{0%,100%{transform:translate(0,0) rotate(0deg);opacity:.7}30%{transform:translate(68%,-28%) rotate(-12deg);opacity:.4}60%{transform:translate(105%,17%) rotate(10deg);opacity:1}82%{transform:translate(30%,6%) rotate(-5deg);opacity:.7}}
+@keyframes square-drift-c{0%,100%{transform:translate(0,0) rotate(0deg);opacity:.65}35%{transform:translate(-80%,65%) rotate(13deg);opacity:.95}65%{transform:translate(-110%,15%) rotate(-9deg);opacity:.35}85%{transform:translate(-20%,30%) rotate(4deg);opacity:.8}}
+@keyframes square-drift-d{0%,100%{transform:translate(0,0) rotate(0deg);opacity:.8}30%{transform:translate(-135%,-100%) rotate(-15deg);opacity:.45}65%{transform:translate(-55%,-165%) rotate(9deg);opacity:.95}85%{transform:translate(-25%,-50%) rotate(-4deg);opacity:.6}}
+@keyframes square-drift-e{0%,100%{transform:translate(0,0) rotate(0deg);opacity:.45}35%{transform:translate(155%,125%) rotate(18deg);opacity:.95}65%{transform:translate(235%,35%) rotate(-12deg);opacity:.6}85%{transform:translate(80%,90%) rotate(5deg);opacity:.9}}
+@media(prefers-reduced-motion:reduce){.hero-composition .hero-square{animation:none!important;will-change:auto}}
