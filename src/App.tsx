@@ -41,20 +41,18 @@ export default function App() {
         <section className="portfolio-hero" aria-labelledby="hero-title">
           <div className="hero-copy">
             <p className="portfolio-kicker"><span className="status-pulse" /> BRUNO SÁNCHEZ / DESARROLLO DE SOFTWARE</p>
-            <h1 id="hero-title">Backend, datos y sistemas que funcionan.</h1>
-            <p className="hero-description">Soy Bruno Sánchez. Desarrollo APIs, sistemas y aplicaciones con foco en backend, datos y lógica de negocio. Me interesa llevar una idea desde su arquitectura hasta un producto que funcione.</p>
+            <h1 id="hero-title">Hola, soy Bruno. Desarrollo software.</h1>
+            <p className="hero-description">Estudio Ingeniería en Informática y me enfoco en desarrollo backend. Acá comparto los sistemas, aplicaciones y APIs que construí, además de mi experiencia profesional.</p>
             <div className="hero-actions">
               <a className="button-lime" href="#proyectos">Explorar proyectos</a>
               
             </div>
             <p className="hero-stack">TypeScript · Node.js · PostgreSQL · Prisma · C# / .NET</p>
           </div>
-          <div className="hero-art" aria-hidden="true">
-            <div className="hero-art-grid" />
-            <div className="art-window art-window-back"><span>01 / ARCHITECTURE</span><i /><i /><i /></div>
-            <div className="art-window art-window-front"><span>BUILDING / REAL SYSTEMS</span><strong>{'{ }'}</strong><small>DESIGN → BUILD → TEST</small></div>
-            <div className="art-orbit" />
-            <span className="art-coordinate"></span>
+          <div className="hero-project" aria-label="Proyecto destacado">
+            <div className="hero-project-top"><span>PROYECTO DESTACADO</span><span>WINDOWS + ANDROID</span></div>
+            <div className="hero-project-image"><img src={showcase.find(p => p.id === 'gestion')?.image} alt="Vista previa del sistema Gestión 2.0" /></div>
+            <div className="hero-project-bottom"><div><strong>Gestión 2.0</strong><p>Migración y desarrollo de un sistema de gestión con sincronización entre dispositivos.</p></div><a href="#proyectos" aria-label="Ver Gestión 2.0 en proyectos">Ver proyecto</a></div>
           </div>
         </section>
 
