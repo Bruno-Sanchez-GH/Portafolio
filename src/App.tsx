@@ -40,19 +40,24 @@ export default function App() {
       <main className="shell portfolio-main">
         <section className="portfolio-hero" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <p className="portfolio-kicker"><span className="status-pulse" /> BRUNO SÁNCHEZ / DESARROLLO DE SOFTWARE</p>
-            <h1 id="hero-title">Hola, soy Bruno. Desarrollo software.</h1>
-            <p className="hero-description">Estudio Ingeniería en Informática y me enfoco en desarrollo backend. Acá comparto los sistemas, aplicaciones y APIs que construí, además de mi experiencia profesional.</p>
+            <p className="portfolio-kicker">INGENIERÍA EN INFORMÁTICA · UNIVERSIDAD BLAS PASCAL</p>
+            <h1 id="hero-title">Desarrollador<br />backend<span className="hero-period">.</span></h1>
+            <p className="hero-description">Soy Bruno Sánchez. Desarrollo aplicaciones y APIs con TypeScript, Node.js y bases de datos. En este portfolio muestro proyectos propios y mi experiencia en desarrollo de software.</p>
             <div className="hero-actions">
               <a className="button-lime" href="#proyectos">Explorar proyectos</a>
               
             </div>
             <p className="hero-stack">TypeScript · Node.js · PostgreSQL · Prisma · C# / .NET</p>
           </div>
-          <div className="hero-project" aria-label="Proyecto destacado">
-            <div className="hero-project-top"><span>PROYECTO DESTACADO</span><span>WINDOWS + ANDROID</span></div>
-            <div className="hero-project-image"><img src={showcase.find(p => p.id === 'gestion')?.image} alt="Vista previa del sistema Gestión 2.0" /></div>
-            <div className="hero-project-bottom"><div><strong>Gestión 2.0</strong><p>Migración y desarrollo de un sistema de gestión con sincronización entre dispositivos.</p></div><a href="#proyectos" aria-label="Ver Gestión 2.0 en proyectos">Ver proyecto</a></div>
+          <div className="hero-composition" aria-hidden="true">
+            <div className="hero-square hero-square-a" />
+            <div className="hero-square hero-square-b" />
+            <div className="hero-square hero-square-c" />
+            <div className="hero-square hero-square-d" />
+            <div className="hero-square hero-square-e" />
+            <div className="hero-composition-line hero-composition-line-h" />
+            <div className="hero-composition-line hero-composition-line-v" />
+            <div className="hero-composition-core" />
           </div>
         </section>
 
