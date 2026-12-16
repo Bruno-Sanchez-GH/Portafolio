@@ -33,7 +33,7 @@ export default function App() {
           <a href="#experiencia">Experiencia</a>
           <a href="#academicos">Académicos</a>
           <a href="#sobre-mi">Sobre mí</a>
-          <button type="button" onClick={e => setContactTrigger(e.currentTarget)}>Contacto ↗</button>
+          <button type="button" onClick={e => setContactTrigger(e.currentTarget)}>Contacto</button>
         </nav>
       </header>
 
@@ -44,7 +44,7 @@ export default function App() {
             <h1 id="hero-title">Backend, datos y sistemas que funcionan.</h1>
             <p className="hero-description">Soy Bruno Sánchez. Desarrollo APIs, sistemas y aplicaciones con foco en backend, datos y lógica de negocio. Me interesa llevar una idea desde su arquitectura hasta un producto que funcione.</p>
             <div className="hero-actions">
-              <a className="button-lime" href="#proyectos">Explorar proyectos <span aria-hidden="true">↗</span></a>
+              <a className="button-lime" href="#proyectos">Explorar proyectos</a>
               
             </div>
             <p className="hero-stack">TypeScript · Node.js · PostgreSQL · Prisma · C# / .NET</p>
@@ -67,9 +67,9 @@ export default function App() {
                 <div className="feature-meta"><span>{project.category}</span></div>
                 <h3>{project.title}</h3><p>{project.description}</p>
                 <div className="feature-actions">
-                  <button type="button" onClick={e => open(project, e.currentTarget)}>Ver detalles <span aria-hidden="true">→</span></button>
-                  {project.primary.kind === 'external' && <a href={project.primary.url} target="_blank" rel="noopener noreferrer">Abrir demo ↗</a>}
-                  {project.repository && <a href={project.repository} target="_blank" rel="noopener noreferrer">Código ↗</a>}
+                  <button type="button" onClick={e => open(project, e.currentTarget)}>Ver detalles</button>
+                  {project.primary.kind === 'external' && <a href={project.primary.url} target="_blank" rel="noopener noreferrer">Abrir demo</a>}
+                  {project.repository && <a href={project.repository} target="_blank" rel="noopener noreferrer">Código</a>}
                 </div>
               </div>
             </article>)}
@@ -78,18 +78,18 @@ export default function App() {
 
         <section id="experiencia" className="portfolio-section experience-section" aria-labelledby="experience-heading">
           <div className="section-heading"><div><p className="section-index">02 / EXPERIENCIA</p><h2 id="experience-heading">Experiencia en un equipo.</h2></div></div>
-          <div className="experience-panel"><div className="experience-mark">NK<span>.</span></div><div><p className="section-index">PASANTÍA DE DESARROLLO DE SOFTWARE</p><h3>Nexo Kinetics</h3><p>Trabajo sobre una aplicación existente: análisis de código, mejora de funcionalidades, pruebas y revisión de rendimiento. Experiencia colaborando con un equipo y comprendiendo decisiones técnicas de un producto real.</p></div>{internship && <button type="button" onClick={e => open(internship, e.currentTarget)}>Conocer mi experiencia ↗</button>}</div>
+          <div className="experience-panel"><div className="experience-photo">{internship && <img src={internship.image} alt="Imagen de presentación de Nexo Kinetics" loading="lazy" />}</div><div><p className="section-index">PASANTÍA DE DESARROLLO DE SOFTWARE</p><h3>Nexo Kinetics</h3><p>Trabajo sobre una aplicación existente: análisis de código, mejora de funcionalidades, pruebas y revisión de rendimiento. Experiencia colaborando con un equipo y comprendiendo decisiones técnicas de un producto real.</p></div>{internship && <button type="button" onClick={e => open(internship, e.currentTarget)}>Conocer mi experiencia</button>}</div>
         </section>
 
         <section id="academicos" className="portfolio-section" aria-labelledby="academic-heading">
           <div className="section-heading"><div><p className="section-index">03 / FORMACIÓN EN PRÁCTICA</p><h2 id="academic-heading">Proyectos académicos.</h2></div><p>Experiencias de aprendizaje y trabajo en equipo, separadas de mis productos personales.</p></div>
-          <div className="academic-grid">{academic.map(project => <article className="academic-card" key={project.id}><div className={`academic-image media-${project.imageTheme}`}><img src={project.image} alt={project.imageAlt} loading="lazy" /></div><div><p className="section-index">{project.category}</p><h3>{project.title}</h3><p>{project.description}</p><button type="button" onClick={e => open(project, e.currentTarget)}>Ver detalles ↗</button></div></article>)}</div>
+          <div className="academic-grid">{academic.map(project => <article className="academic-card" key={project.id}><div className={`academic-image media-${project.imageTheme}`}><img src={project.image} alt={project.imageAlt} loading="lazy" /></div><div><p className="section-index">{project.category}</p><h3>{project.title}</h3><p>{project.description}</p><button type="button" onClick={e => open(project, e.currentTarget)}>Ver detalles</button></div></article>)}</div>
         </section>
 
-        <section id="sobre-mi" className="portfolio-section about-section" aria-labelledby="about-heading"><div><p className="section-index">04 / SOBRE MÍ</p><h2 id="about-heading">Cómo trabajo y qué estoy aprendiendo.</h2></div><div className="about-copy"><p>{aboutContent.education} Me especializo en desarrollo backend y disfruto entender cómo funcionan los sistemas por dentro: modelado de datos, reglas de negocio, APIs y pruebas.</p><p>Combino proyectos propios con experiencia de pasantía. Busco seguir creciendo dentro de un equipo de ingeniería, aportar soluciones y aprender de problemas reales.</p><a href={links.cvPdf} target="_blank" rel="noopener noreferrer">Consultar currículum ↗</a></div></section>
+        <section id="sobre-mi" className="portfolio-section about-section" aria-labelledby="about-heading"><div><p className="section-index">04 / SOBRE MÍ</p><h2 id="about-heading">Cómo trabajo y qué estoy aprendiendo.</h2></div><div className="about-copy"><p>{aboutContent.education} Me especializo en desarrollo backend y disfruto entender cómo funcionan los sistemas por dentro: modelado de datos, reglas de negocio, APIs y pruebas.</p><p>Combino proyectos propios con experiencia de pasantía. Busco seguir creciendo dentro de un equipo de ingeniería, aportar soluciones y aprender de problemas reales.</p><a href={links.cvPdf} target="_blank" rel="noopener noreferrer">Consultar currículum</a></div></section>
       </main>
 
-      <footer className="portfolio-footer"><div className="shell footer-inner"><div><p className="section-index">¿CONSTRUIMOS ALGO?</p><h2>Hablemos<span>.</span></h2><a href={links.email}>brnosnchez@gmail.com ↗</a></div><div className="footer-links"><a href={links.github} target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/bruno-sanchez-64b2983b3/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href={links.cvPdf} target="_blank" rel="noopener noreferrer">Currículum ↗</a><small>Bruno Sánchez · Villa Allende, Córdoba</small></div></div></footer>
+      <footer className="portfolio-footer"><div className="shell footer-inner"><div><p className="section-index">¿CONSTRUIMOS ALGO?</p><h2>Hablemos<span>.</span></h2><a href={links.email}>brnosnchez@gmail.com</a></div><div className="footer-links"><a href={links.github} target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/bruno-sanchez-64b2983b3/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href={links.cvPdf} target="_blank" rel="noopener noreferrer">Currículum</a><small>Bruno Sánchez · Villa Allende, Córdoba</small></div></div></footer>
     </div>
     {detail && <ProjectModal project={detail.project} trigger={detail.trigger} onClose={closeDetail} />}
     {contactTrigger && <Contact trigger={contactTrigger} onClose={closeContact} />}

@@ -126,3 +126,10 @@ body{height:auto!important;min-height:100vh!important;overflow-x:hidden!importan
 .portfolio-footer h2{font-family:Arial,Helvetica,sans-serif;font-weight:650}
 @media(max-width:900px){.portfolio-hero{grid-template-columns:1fr}.hero-art{max-width:460px}.experience-panel{grid-template-columns:75px 1fr}}
 @media(max-width:650px){.portfolio-hero h1{font-size:clamp(2.9rem,11vw,4.7rem)}.featured-grid{grid-template-columns:1fr}.feature-lead{display:flex}.feature-mis-horitas,.feature-log-api,.feature-despues-dividimos{grid-column:auto;grid-row:auto}.feature-mis-horitas .feature-visual{height:290px}.experience-panel{grid-template-columns:1fr}.academic-card{grid-template-columns:1fr}}
+
+/* Accessible text-only links and a real project visual instead of faux brand initials */
+.experience-panel{grid-template-columns:minmax(210px,33%) minmax(0,1fr);gap:30px}
+.experience-photo{min-height:245px;align-self:stretch;display:grid;place-items:center;background:#151c19;overflow:hidden}
+.experience-photo img{display:block;width:100%;height:100%;max-height:320px;object-fit:contain;padding:16px}
+.experience-panel>button{grid-column:2;justify-self:start;border-bottom:1px solid var(--lime);padding-bottom:7px}
+@media(max-width:650px){.experience-panel{grid-template-columns:1fr}.experience-panel>button{grid-column:1}.experience-photo{min-height:185px}}
