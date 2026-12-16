@@ -145,3 +145,5 @@ body{height:auto!important;min-height:100vh!important;overflow-x:hidden!importan
 .horitas-controls button[aria-pressed="true"]{border-color:#d8e7a9;color:#d8e7a9;background:#303b2e}
 .horitas-gallery-note{font-size:.76rem;color:#b6bdb2;margin:12px 0 0}
 @media(max-width:520px){.horitas-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.horitas-screen{min-height:360px;padding:10px}}
+
+.feature-card,.academic-card,.experience-panel{cursor:pointer}.feature-card:focus-visible,.academic-card:focus-visible,.experience-panel:focus-visible{outline:2px solid var(--lime);outline-offset:3px}.academic-card:hover,.experience-panel:hover{border-color:#9fb38c}.feature-card button,.academic-card button,.experience-panel button{cursor:pointer}
