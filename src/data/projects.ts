@@ -112,7 +112,7 @@ export const projects: readonly Project[] = [
     category: 'Proyecto comercial · Caso de estudio',
     description: 'Sistema de gestión comercial offline-first para Windows y Android.',
     image: publicAsset('assets/gestion.webp'),
-    imageAlt: 'Esquema técnico de Gestión 2.0: persistencia, dominio y sincronización',
+    imageAlt: 'Captura de la pantalla de inicio de Gestión 2.0',
     imageTheme: 'dark',
     primary: { label: 'Ver caso de estudio', kind: 'detail' },
     details: {
@@ -129,9 +129,9 @@ export const projects: readonly Project[] = [
     title: 'Mis Horitas',
     category: 'Proyecto personal · iOS',
     description: 'Registro de jornadas laborales con persistencia local y exportación de datos.',
-    image: '',
-    imageAlt: '',
-    imageTheme: 'dark',
+    image: publicAsset('assets/mis-horitas.webp'),
+    imageAlt: 'Captura del calendario de Mis Horitas, sin datos identificativos',
+    imageTheme: 'light',
     primary: { label: 'Sobre el proyecto', kind: 'detail' },
     details: {
       summary: 'Aplicación de iOS construida con TypeScript, React Native y Expo. Registra jornadas laborales y utiliza SQLite para conservar el historial sin conexión. Código privado.',
