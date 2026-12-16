@@ -183,7 +183,7 @@ export const projects: readonly Project[] = [
   {
     id: 'nexo-kinetics',
     title: 'Nexo Kinetics',
-    category: 'Pasantía en Nexo Kinetics · Septiembre 2026 — Actualidad.',
+    category: 'Pasantía en Nexo Kinetics · Septiembre 2026 — 8 de diciembre de 2026.',
     description: 'Colaboración en análisis de código, mejora de funcionalidades, pruebas y revisión de rendimiento de una aplicación real.',
     image: publicAsset('assets/nexo-kinetics.webp'),
     imageAlt: 'Logo de Nexo Kinetics',
