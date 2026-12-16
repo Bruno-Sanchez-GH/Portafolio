@@ -23,14 +23,14 @@ export function ProjectCard({ project, interactive, priority = false, onOpenDeta
   return (
     <>
       <div className={`media-frame media-${project.imageTheme}`}>
-        <img
+        {project.image ? <img
           className="project-image"
           src={project.image}
           alt={project.imageAlt}
           loading={priority ? 'eager' : 'lazy'}
           fetchPriority={priority ? 'high' : 'auto'}
           draggable={false}
-        />
+        /> : <div style={{ minHeight: '14rem', width: '100%', height: '100%', display: 'grid', placeContent: 'center', textAlign: 'center', padding: '2rem', background: '#151b24', color: '#f3f7fb' }}><h2 style={{ fontSize: 'clamp(1.8rem, 5vw, 3.5rem)', margin: '0 0 0.6rem' }}>{project.title}</h2><p style={{ maxWidth: '28rem', margin: '0 auto', color: '#bac9da' }}>{project.description}</p></div>}
       </div>
       <div className="slide-info">
         <div className="slide-heading">

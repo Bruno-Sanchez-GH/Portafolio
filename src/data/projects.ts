@@ -22,7 +22,7 @@ export const links = {
 export const aboutContent = {
   title: 'Hola, soy Bruno.',
   education: 'Estudiante de tercer año de Ingeniería en Informática.',
-  focus: 'Me enfoco en el desarrollo backend y en crear aplicaciones que resuelvan problemas cotidianos.',
+  focus: 'Me enfoco en el desarrollo backend con Node.js, TypeScript y PostgreSQL: APIs REST, datos, autenticación y lógica de negocio.',
   internship: 'Actualmente realizo una pasantía de desarrollo de software en Nexo Kinetics, donde sumo experiencia trabajando dentro de un equipo y en un entorno profesional.',
   universityLogo: publicAsset('assets/logos/logo-ubp.png'),
   technologies: [
@@ -32,7 +32,7 @@ export const aboutContent = {
   ],
 } as const
 
-export type ProjectId = 'about' | 'despues-dividimos' | 'log-api' | 'fitlogic' | 'bookspace' | 'nexo-kinetics' | 'cv'
+export type ProjectId = 'about' | 'despues-dividimos' | 'log-api' | 'gestion' | 'mis-horitas' | 'fitlogic' | 'bookspace' | 'nexo-kinetics' | 'cv'
 
 export type ProjectDetails = {
   summary: string
@@ -73,18 +73,17 @@ export const projects: readonly Project[] = [
     id: 'despues-dividimos',
     title: 'Después Dividimos',
     category: 'Proyecto personal',
-    description: 'Aplicación para organizar gastos compartidos en viajes, juntadas y grupos. El backend está en desarrollo.',
+    description: 'Aplicación para organizar gastos compartidos en viajes, juntadas y grupos. Utiliza Node.js, TypeScript, Express, PostgreSQL y Prisma.',
     image: publicAsset('assets/despues-dividimos.webp'),
     imageAlt: 'Captura de la interfaz de Después Dividimos',
     imageTheme: 'light',
     primary: { label: 'Ver proyecto', kind: 'external', url: links.despuesDividimosWeb },
-    repository: links.despuesDividimosRepository,
     details: {
       summary: 'Aplicación para organizar gastos compartidos durante viajes, juntadas y actividades grupales. Permite llevar un registro de quién pagó y cómo se distribuyen los gastos entre los participantes.',
       features: [
-        'Organizar grupos, viajes y actividades.',
-        'Registrar gastos y sus participantes.',
-        'Consultar balances para saber cuánto le corresponde pagar o recibir a cada persona.',
+        'Gestionar usuarios, grupos y permisos por membresía.',
+        'Registrar operaciones transaccionales y dividir importes en centavos.',
+        'Consultar gastos y balances por participante.',
       ],
     },
   },
@@ -92,7 +91,7 @@ export const projects: readonly Project[] = [
     id: 'log-api',
     title: 'Log API',
     category: 'Proyecto personal',
-    description: 'API para centralizar logs e incidentes de distintos proyectos.',
+    description: 'API REST con Node.js, TypeScript y PostgreSQL para centralizar logs e incidentes de distintos proyectos.',
     image: publicAsset('assets/log-api.webp'),
     imageAlt: 'Captura de la documentación de Log API',
     imageTheme: 'dark',
@@ -101,9 +100,45 @@ export const projects: readonly Project[] = [
     details: {
       summary: 'API para centralizar logs y errores de distintos proyectos, pensada para facilitar su seguimiento. Permite organizar los registros y agrupar errores relacionados en incidentes.',
       features: [
-        'Recibir logs mediante claves de acceso por proyecto.',
-        'Consultar registros con filtros y revisar incidentes.',
-        'Explorar los endpoints mediante documentación Swagger.',
+        'Recibir logs mediante API keys revocables y autenticación JWT.'
+        'Aislar datos por propietario, agrupar errores y consultar con filtros y paginación.'
+        'Explorar endpoints con Swagger y verificar comportamientos mediante pruebas automatizadas.'
+      ],
+    },
+  },
+  {
+    id: 'gestion',
+    title: 'Gestión 2.0',
+    category: 'Proyecto comercial · Caso de estudio',
+    description: 'Sistema de gestión comercial offline-first para Windows y Android.',
+    image: publicAsset('assets/gestion.webp'),
+    imageAlt: 'Esquema técnico de Gestión 2.0: persistencia, dominio y sincronización',
+    imageTheme: 'dark',
+    primary: { label: 'Ver caso de estudio', kind: 'detail' },
+    details: {
+      summary: 'Modernización de un sistema comercial. Bases SQLite locales, reglas comerciales compartidas en C#/.NET y sincronización con Cloudflare Workers y D1. El código es privado.',
+      features: [
+        'Registrar operaciones comerciales y conservar cambios sin conexión.',
+        'Migrar datos y sincronizar con operaciones idempotentes y resolución de conflictos.',
+        'Validar lógica de negocio y persistencia mediante pruebas automatizadas.',
+      ],
+    },
+  },
+  {
+    id: 'mis-horitas',
+    title: 'Mis Horitas',
+    category: 'Proyecto personal · iOS',
+    description: 'Registro de jornadas laborales con persistencia local y exportación de datos.',
+    image: '',
+    imageAlt: '',
+    imageTheme: 'dark',
+    primary: { label: 'Sobre el proyecto', kind: 'detail' },
+    details: {
+      summary: 'Aplicación de iOS construida con TypeScript, React Native y Expo. Registra jornadas laborales y utiliza SQLite para conservar el historial sin conexión. Código privado.',
+      features: [
+        'Registrar entradas, salidas, turnos y horas trabajadas.',
+        'Consultar el historial y recibir recordatorios de horario.',
+        'Exportar datos a Excel y CSV y realizar copias JSON.',
       ],
     },
   },
@@ -149,7 +184,7 @@ export const projects: readonly Project[] = [
     id: 'nexo-kinetics',
     title: 'Nexo Kinetics',
     category: 'Pasantía en Nexo Kinetics · Septiembre 2026 — Actualidad.',
-    description: 'Experiencia en desarrollo de software dentro de un equipo y un entorno profesional.',
+    description: 'Colaboración en análisis de código, mejora de funcionalidades, pruebas y revisión de rendimiento de una aplicación real.',
     image: publicAsset('assets/nexo-kinetics.webp'),
     imageAlt: 'Logo de Nexo Kinetics',
     imageTheme: 'black',

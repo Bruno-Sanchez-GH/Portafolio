@@ -50,7 +50,7 @@ export const ProjectCarousel = forwardRef<ProjectCarouselHandle, ProjectCarousel
       projects[(activeIndex - 1 + projects.length) % projects.length],
     ]
     adjacent.forEach((project) => {
-      if ('image' in project) preload(project.image)
+      if ('image' in project && project.image) preload(project.image)
     })
   }, [activeIndex])
 
