@@ -23,7 +23,7 @@ export const aboutContent = {
   title: 'Hola, soy Bruno.',
   education: 'Estudiante de tercer año de Ingeniería en Informática.',
   focus: 'Me enfoco en el desarrollo backend con Node.js, TypeScript y PostgreSQL: APIs REST, datos, autenticación y lógica de negocio.',
-  internship: 'Actualmente realizo una pasantía de desarrollo de software en Nexo Kinetics, donde sumo experiencia trabajando dentro de un equipo y en un entorno profesional.',
+  internship: 'Realicé una pasantía de desarrollo de software en Nexo Kinetics hasta el 8 de diciembre de 2026, trabajando en un entorno profesional.',
   universityLogo: publicAsset('assets/logos/logo-ubp.png'),
   technologies: [
     { name: 'TypeScript', logo: publicAsset('assets/logos/typescript.svg') },

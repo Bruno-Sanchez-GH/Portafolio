@@ -78,7 +78,7 @@ export default function App() {
 
         <section id="experiencia" className="portfolio-section experience-section" aria-labelledby="experience-heading">
           <div className="section-heading"><div><p className="section-index">02 / EXPERIENCIA</p><h2 id="experience-heading">Experiencia en un equipo.</h2></div></div>
-          <div className="experience-panel"><div className="experience-photo">{internship && <img src={internship.image} alt="Imagen de presentación de Nexo Kinetics" loading="lazy" />}</div><div><p className="section-index">PASANTÍA DE DESARROLLO DE SOFTWARE</p><h3>Nexo Kinetics</h3><p>Trabajo sobre una aplicación existente: análisis de código, mejora de funcionalidades, pruebas y revisión de rendimiento. Experiencia colaborando con un equipo y comprendiendo decisiones técnicas de un producto real.</p></div>{internship && <button type="button" onClick={e => open(internship, e.currentTarget)}>Conocer mi experiencia</button>}</div>
+          <div className="experience-panel"><div className="experience-photo"><img src="https://www.nexokinetics.com/logoExpandedV3.png" alt="Logotipo oficial de Nexo Kinetics" loading="lazy" /></div><div><p className="section-index">PASANTÍA DE DESARROLLO DE SOFTWARE · HASTA EL 08/12/2026</p><h3>Nexo Kinetics</h3><p>Durante mi pasantía trabajé sobre una aplicación existente: analicé código, revisé funcionalidades, realicé pruebas y evalué mejoras de rendimiento en un producto real.</p></div>{internship && <button type="button" onClick={e => open(internship, e.currentTarget)}>Conocer mi experiencia</button>}</div>
         </section>
 
         <section id="academicos" className="portfolio-section" aria-labelledby="academic-heading">
