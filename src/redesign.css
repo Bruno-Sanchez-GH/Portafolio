@@ -135,3 +135,13 @@ body{height:auto!important;min-height:100vh!important;overflow-x:hidden!importan
 @media(max-width:650px){.experience-panel{grid-template-columns:1fr}.experience-panel>button{grid-column:1}.experience-photo{min-height:185px}}
 
 .experience-photo{background:#f7f7f4;min-height:200px;padding:22px}.experience-photo img{object-fit:contain;max-height:170px;padding:0}
+
+/* Real mobile screenshots: full aspect ratio, never crop, manual instant switching. */
+.horitas-gallery{margin:0 0 26px}
+.horitas-screen{display:flex;justify-content:center;align-items:center;background:#e9ede8;min-height:400px;padding:18px}
+.horitas-screen img{display:block;width:auto;height:auto;max-height:min(62vh,680px);max-width:100%;object-fit:contain;box-shadow:0 14px 32px #0003}
+.horitas-controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-top:12px}
+.horitas-controls button{background:transparent;border:1px solid #646c60;color:#d8dfd1;padding:12px 5px;font-size:.8rem}
+.horitas-controls button[aria-pressed="true"]{border-color:#d8e7a9;color:#d8e7a9;background:#303b2e}
+.horitas-gallery-note{font-size:.76rem;color:#b6bdb2;margin:12px 0 0}
+@media(max-width:520px){.horitas-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.horitas-screen{min-height:360px;padding:10px}}

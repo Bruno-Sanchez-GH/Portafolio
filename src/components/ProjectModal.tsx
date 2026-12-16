@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { ShowcaseProject } from '../data/projects'
 import { CloseIcon, ExternalIcon } from './Icons'
 
@@ -15,6 +15,13 @@ const focusableSelector = [
 ].join(',')
 
 export function ProjectModal({ project, trigger, onClose }: ProjectModalProps) {
+  const [activeShot, setActiveShot] = useState(0)
+  const screenshots = [
+    { file: "mis-horitas-1.webp", label: "Inicio" },
+    { file: "mis-horitas-2.webp", label: "Calendario" },
+    { file: "mis-horitas-3.webp", label: "Resumen" },
+    { file: "mis-horitas-4.webp", label: "Configuración" },
+  ]
   const dialogRef = useRef<HTMLDivElement>(null)
   const closeRef = useRef<HTMLButtonElement>(null)
 
@@ -91,7 +98,19 @@ export function ProjectModal({ project, trigger, onClose }: ProjectModalProps) {
 
         {project.details ? (
           <div className="project-modal-content">
-            <div className={`case-study-visual media-${project.imageTheme}`}><img src={project.image} alt={project.imageAlt} /></div>
+            {project.id === 'mis-horitas' ? (
+              <div className="horitas-gallery">
+                <div className="horitas-screen">
+                  <img src={`${import.meta.env.BASE_URL}assets/horitas/${screenshots[activeShot].file}`} alt={`Mis Horitas: pantalla de ${screenshots[activeShot].label.toLowerCase()}`} />
+                </div>
+                <div className="horitas-controls" aria-label="Pantallas de Mis Horitas">
+                  {screenshots.map((shot, index) => (
+                    <button type="button" key={shot.file} aria-pressed={activeShot === index} onClick={() => setActiveShot(index)}>{shot.label}</button>
+                  ))}
+                </div>
+                <p className="horitas-gallery-note">Capturas reales de la aplicación · {activeShot + 1} de {screenshots.length}</p>
+              </div>
+            ) : <div className={`case-study-visual media-${project.imageTheme}`}><img src={project.image} alt={project.imageAlt} /></div>}
             <p className="detail-category">{project.category}</p>
             <h2 id={titleId}>{project.title}</h2>
 
