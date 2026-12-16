@@ -60,7 +60,7 @@ export default function App() {
           <div className="section-heading"><div><p className="section-index">01 / TRABAJO SELECCIONADO</p><h2 id="projects-heading">Software que desarrollé.</h2></div><p>Productos propios y soluciones técnicas. Cada uno representa un problema distinto, decisiones de arquitectura y trabajo concreto.</p></div>
           <div className="featured-grid">
             {featured.map((project, index) => <article key={project.id} role="button" tabIndex={0} aria-label={`Ver detalles de ${project.title}`} onClick={e => { if ((e.target as HTMLElement).closest("a,button")) return; open(project, e.currentTarget) }} onKeyDown={e => { if (e.target === e.currentTarget && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); open(project, e.currentTarget) } }} className={`feature-card feature-${project.id} ${index === 0 ? 'feature-lead' : ''}`}>
-              <div className={`feature-visual media-${project.imageTheme}`}><img src={project.image} alt={project.imageAlt} loading={index === 0 ? 'eager' : 'lazy'} /></div>
+              <div className={`feature-visual media-${project.imageTheme}`}><img src={project.id === 'mis-horitas' ? `${import.meta.env.BASE_URL}assets/horitas/mis-horitas-1.webp` : project.image} alt={project.id === 'mis-horitas' ? 'Pantalla real de Mis Horitas con registro de jornada en iPhone' : project.imageAlt} loading={index === 0 ? 'eager' : 'lazy'} /></div>
               <div className="feature-content">
                 <div className="feature-meta"><span>{project.category}</span></div>
                 <h3>{project.title}</h3><p>{project.description}</p>
